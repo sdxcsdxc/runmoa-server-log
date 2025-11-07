@@ -1,0 +1,14 @@
+name = "runmoa-log"
+main = "./src/index.js"
+compatibility_date = "2024-11-01"
+node_compat = true
+
+account_id = "d803693305c7ebd6a9b44ef5db25c104"
+
+[[hyperdrive]]
+binding = "NEON_DB"
+id = "7ba42c99dd824db89a2bdf2ce1846d75"
+
+# 크론(1분마다)
+[triggers]
+crons = ["* * * * *"]
